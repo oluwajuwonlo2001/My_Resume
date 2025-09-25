@@ -1,0 +1,20 @@
+body {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f0f8ff;
+}
+h1{
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 36px;
+    color: #2a9d8f; /* teal */
+    margin-bottom: 5px;
+}
+h2{
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    color: #2a9d8f; /* teal */
+    margin-bottom: 5px;
+}
